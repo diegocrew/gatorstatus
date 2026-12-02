@@ -44295,3 +44295,9 @@
 {"ts": "2026-12-02 21:37:33 CET", "service": "epic_store", "status": "up"}
 {"ts": "2026-12-02 21:37:33 CET", "service": "psn", "status": "up"}
 {"ts": "2026-12-02 21:37:34 CET", "service": "discord", "status": "up"}
+{"ts": "2026-12-02 21:46:09 CET", "service": "ea", "status": "up"}
+{"ts": "2026-12-02 21:46:09 CET", "service": "steam", "status": "up"}
+{"ts": "2026-12-02 21:46:09 CET", "service": "ubisoft", "status": "up"}
+{"ts": "2026-12-02 21:46:09 CET", "service": "epic_store", "status": "up"}
+{"ts": "2026-12-02 21:46:09 CET", "service": "psn", "status": "up"}
+{"ts": "2026-12-02 21:46:10 CET", "service": "discord", "status": "up"}
