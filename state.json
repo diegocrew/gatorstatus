@@ -1,29 +1,29 @@
 {
   "ea": {
     "status": "up",
-    "since": "2026-12-04 02:56:00 CET"
+    "since": "2026-12-04 03:13:12 CET"
   },
   "steam": {
     "status": "up",
-    "since": "2026-12-04 02:56:00 CET"
+    "since": "2026-12-04 03:13:12 CET"
   },
   "ubisoft": {
     "status": "up",
-    "since": "2026-12-04 02:56:00 CET"
+    "since": "2026-12-04 03:13:12 CET"
   },
   "epic_store": {
     "status": "up",
     "raw_status": "operational",
-    "since": "2026-12-04 02:56:01 CET"
+    "since": "2026-12-04 03:13:12 CET"
   },
   "psn": {
     "status": "up",
     "raw_status": "up",
-    "since": "2026-12-04 02:56:01 CET"
+    "since": "2026-12-04 03:13:13 CET"
   },
   "discord": {
     "status": "up",
     "raw_status": "none",
-    "since": "2026-12-04 02:56:01 CET"
+    "since": "2026-12-04 03:13:13 CET"
   }
 }
