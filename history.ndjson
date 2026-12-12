@@ -51105,3 +51105,9 @@
 {"ts": "2026-12-12 02:49:04 CET", "service": "epic_store", "status": "up"}
 {"ts": "2026-12-12 02:49:04 CET", "service": "psn", "status": "up"}
 {"ts": "2026-12-12 02:49:04 CET", "service": "discord", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "ea", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "steam", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "ubisoft", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "epic_store", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "psn", "status": "up"}
+{"ts": "2026-12-12 02:56:16 CET", "service": "discord", "status": "up"}
