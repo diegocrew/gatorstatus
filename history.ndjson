@@ -60690,3 +60690,9 @@
 {"ts": "2026-12-24 05:06:49 CET", "service": "epic_store", "status": "up"}
 {"ts": "2026-12-24 05:06:49 CET", "service": "psn", "status": "up"}
 {"ts": "2026-12-24 05:06:50 CET", "service": "discord", "status": "up"}
+{"ts": "2026-12-24 05:17:37 CET", "service": "ea", "status": "up"}
+{"ts": "2026-12-24 05:17:37 CET", "service": "steam", "status": "up"}
+{"ts": "2026-12-24 05:17:37 CET", "service": "ubisoft", "status": "up"}
+{"ts": "2026-12-24 05:17:38 CET", "service": "epic_store", "status": "up"}
+{"ts": "2026-12-24 05:17:38 CET", "service": "psn", "status": "up"}
+{"ts": "2026-12-24 05:17:38 CET", "service": "discord", "status": "up"}
