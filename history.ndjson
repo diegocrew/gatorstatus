@@ -66333,3 +66333,9 @@
 {"ts": "2026-12-31 03:52:51 CET", "service": "epic_store", "status": "up"}
 {"ts": "2026-12-31 03:52:51 CET", "service": "psn", "status": "up"}
 {"ts": "2026-12-31 03:52:52 CET", "service": "discord", "status": "up"}
+{"ts": "2026-12-31 04:07:04 CET", "service": "ea", "status": "up"}
+{"ts": "2026-12-31 04:07:04 CET", "service": "steam", "status": "up"}
+{"ts": "2026-12-31 04:07:04 CET", "service": "ubisoft", "status": "up"}
+{"ts": "2026-12-31 04:07:04 CET", "service": "epic_store", "status": "up"}
+{"ts": "2026-12-31 04:07:04 CET", "service": "psn", "status": "up"}
+{"ts": "2026-12-31 04:07:05 CET", "service": "discord", "status": "up"}
